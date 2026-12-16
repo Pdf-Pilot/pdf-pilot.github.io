@@ -34,7 +34,7 @@ export function HindiHomePage() {
         </h1>
         <Link
           to="/"
-          className="rounded-xl border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900"
+          className="rounded-xl border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
         >
           Switch to English (104 Tools)
         </Link>

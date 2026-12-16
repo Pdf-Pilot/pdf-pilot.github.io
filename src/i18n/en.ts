@@ -1,6 +1,6 @@
 export const en = {
   appName: 'PDF Pilot',
-  tagline: '100% Client-Side, Private & Offline PDF Tools',
+  tagline: 'Free Online PDF Tools — Fast, Private & No Sign-Up',
   privacyBanner: '100% browser-based local PDF tools.',
   privacyShort: 'Offline PDF tools',
   searchPlaceholder: 'Search 100+ PDF tools (merge, compress, OCR, redact, AES-256...)',

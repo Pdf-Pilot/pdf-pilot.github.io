@@ -5,7 +5,6 @@ import {
   FileText,
   Languages,
   Moon,
-  Scale,
   Sun,
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
@@ -167,13 +166,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
             >
               Contact
             </a>
-            <Link
-              to="/licenses/"
-              className="inline-flex items-center gap-1.5 font-medium text-blue-600 hover:underline dark:text-blue-400"
-            >
-              <Scale className="h-3.5 w-3.5" />
-              {t.licenses}
-            </Link>
           </div>
         </div>
       </footer>

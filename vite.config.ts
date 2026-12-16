@@ -15,7 +15,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', '.nojekyll'],
       manifest: {
-        name: 'PDF Pilot — Client-Side PDF Tools',
+        name: 'PDF Pilot — Free Online PDF Tools',
         short_name: 'PDF Pilot',
         description:
           '100% client-side, private, offline PDF Pilot suite running locally in your browser.',
@@ -34,6 +34,9 @@ export default defineConfig({
         ],
       },
       workbox: {
+        skipWaiting: true,
+        clientsClaim: true,
+        cleanupOutdatedCaches: true,
         maximumFileSizeToCacheInBytes: 10 * 1024 * 1024,
         globPatterns: ['**/*.{js,css,html,svg,ico,mjs}', 'engines/qpdf/**'],
         navigateFallback: 'index.html',

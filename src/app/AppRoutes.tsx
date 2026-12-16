@@ -2,7 +2,6 @@ import { Navigate, Route, Routes, useParams } from 'react-router-dom';
 import { Layout } from './Layout';
 import { HomePage } from './HomePage';
 import { ToolPage } from './ToolPage';
-import { LicensesPage } from './LicensesPage';
 import { HindiHomePage } from './HindiHomePage';
 import { HindiToolPage } from './HindiToolPage';
 import { IndiaLandingPage } from './IndiaLandingPage';
@@ -75,8 +74,6 @@ export function AppRoutes() {
         <Route path="/terms" element={<Navigate to="/terms/" replace />} />
         <Route path="/contact/" element={<ContactPage />} />
         <Route path="/contact" element={<Navigate to="/contact/" replace />} />
-        <Route path="/licenses/" element={<LicensesPage />} />
-        <Route path="/licenses" element={<Navigate to="/licenses/" replace />} />
 
         <Route path="/tool/:toolId/*" element={<LegacyToolRedirect />} />
         <Route path="/:slug/" element={<SlugDispatcher />} />

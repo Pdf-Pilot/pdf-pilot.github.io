@@ -1,6 +1,6 @@
 export const hi = {
   appName: 'PDF पायलट',
-  tagline: '100% ब्राउज़र-आधारित, निजी और ऑफ़लाइन PDF टूल्स',
+  tagline: 'सभी ज़रूरी PDF टूल्स एक जगह — मुफ़्त, तेज़ और निजी',
   privacyBanner: '100% ब्राउज़र-आधारित ऑफ़लाइन PDF टूल्स।',
   privacyShort: 'ऑफ़लाइन PDF टूल्स',
   searchPlaceholder: '100+ PDF टूल्स खोजें (मर्ज, कंप्रेस, OCR, पासवर्ड...)',

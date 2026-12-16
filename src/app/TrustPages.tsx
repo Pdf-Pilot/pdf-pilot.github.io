@@ -49,9 +49,6 @@ export function AboutPage() {
           <Link to="/client-side-vs-server-pdf-tools/" className="text-blue-600 hover:underline">
             Client-Side vs Cloud PDF Tools Comparison →
           </Link>
-          <Link to="/licenses/" className="text-blue-600 hover:underline">
-            View All Open Source Licenses →
-          </Link>
         </div>
       </div>
     </article>

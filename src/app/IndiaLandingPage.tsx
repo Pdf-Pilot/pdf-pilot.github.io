@@ -106,7 +106,7 @@ export function IndiaLandingPage({ forcedSlug }: { forcedSlug?: string } = {}) {
         {spec.hindiRoute && (
           <Link
             to={spec.hindiRoute}
-            className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 font-medium text-blue-700 hover:bg-blue-100 dark:border-blue-900 dark:bg-blue-950/50 dark:text-blue-300"
+            className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 font-medium text-blue-700 transition hover:bg-blue-100 dark:border-blue-900 dark:bg-blue-950/50 dark:text-blue-300 dark:hover:bg-blue-900/60"
           >
             हिन्दी में देखें
           </Link>

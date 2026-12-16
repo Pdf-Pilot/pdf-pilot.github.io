@@ -146,7 +146,6 @@ const routes = [
   '/privacy-policy/',
   '/terms/',
   '/contact/',
-  '/licenses/',
   ...tools.map((t) => t.route),
   ...INDIA_LANDING_PAGES.map((p) => p.route),
   ...HINDI_TOOL_PAGES.map((p) => p.route),
