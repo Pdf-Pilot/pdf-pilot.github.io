@@ -115,6 +115,14 @@ function main() {
   if (!fs.existsSync(distDir)) {
     throw new Error('dist/ folder does not exist.');
   }
+  if (
+    !fs.existsSync(path.join(distDir, 'sitemap.xml')) ||
+    !fs.existsSync(path.join(distDir, 'robots.txt'))
+  ) {
+    throw new Error(
+      'dist/ is missing prerendered SEO files (sitemap.xml / robots.txt). Run full "npm run build" first.'
+    );
+  }
 
   // Guarantee .nojekyll exists so Jekyll never filters nested assets/folders.
   const nojekyllPath = path.join(distDir, '.nojekyll');
@@ -122,45 +130,47 @@ function main() {
     fs.writeFileSync(nojekyllPath, '', 'utf8');
   }
 
-  const gitDir = path.resolve(rootDir, runGit(['rev-parse', '--git-dir']));
-  const tmpIndex = path.join(
-    os.tmpdir(),
-    `pdf-pilot-gh-pages-${process.pid}-${Date.now()}.idx`
-  );
+  const userName =
+    (() => {
+      try {
+        return runGit(['config', '--get', 'user.name']);
+      } catch {
+        return '';
+      }
+    })() || 'PDF Pilot Deploy';
+  const userEmail =
+    (() => {
+      try {
+        return runGit(['config', '--get', 'user.email']);
+      } catch {
+        return '';
+      }
+    })() || 'deploy@pdf-pilot.github.io';
+
+  const tmpRepo = fs.mkdtempSync(path.join(os.tmpdir(), 'pdf-pilot-gh-pages-'));
 
   try {
-    const gitEnv = {
-      ...process.env,
-      GIT_INDEX_FILE: tmpIndex,
-    };
+    fs.cpSync(distDir, tmpRepo, { recursive: true });
 
-    execFileSync(
-      'git',
-      ['-c', 'core.autocrlf=false', '--git-dir', gitDir, '--work-tree', distDir, 'add', '-f', '-A', '.'],
-      { cwd: distDir, env: gitEnv, stdio: 'pipe' }
-    );
+    const runTmpGit = (gitArgs) =>
+      execFileSync('git', gitArgs, {
+        cwd: tmpRepo,
+        encoding: 'utf8',
+        stdio: ['ignore', 'pipe', 'pipe'],
+      }).trim();
 
-    const fileListRaw = execFileSync(
-      'git',
-      ['--git-dir', gitDir, 'ls-files'],
-      { cwd: rootDir, env: gitEnv, encoding: 'utf8' }
-    );
-    const stagedCount = fileListRaw.split(/\r?\n/).filter(Boolean).length;
+    runTmpGit(['init', '-b', targetBranch]);
+    runTmpGit(['config', 'core.autocrlf', 'false']);
+    runTmpGit(['config', 'user.name', userName]);
+    runTmpGit(['config', 'user.email', userEmail]);
+    runTmpGit(['add', '-A']);
 
-    const treeSha = execFileSync(
-      'git',
-      ['--git-dir', gitDir, 'write-tree'],
-      { cwd: rootDir, env: gitEnv, encoding: 'utf8' }
-    ).trim();
-
+    const stagedCount = runTmpGit(['ls-files']).split(/\r?\n/).filter(Boolean).length;
     const commitMsg = `Deploy PDF Pilot to ${targetBranch} (${new Date().toISOString()})`;
-    const commitSha = execFileSync(
-      'git',
-      ['--git-dir', gitDir, 'commit-tree', treeSha, '-m', commitMsg],
-      { cwd: rootDir, env: gitEnv, encoding: 'utf8' }
-    ).trim();
+    runTmpGit(['commit', '-m', commitMsg]);
+    const commitSha = runTmpGit(['rev-parse', '--short', 'HEAD']);
 
-    console.log(`\nPrepared ${targetBranch} orphan commit ${commitSha.slice(0, 8)} (${stagedCount} files).`);
+    console.log(`\nPrepared ${targetBranch} orphan commit ${commitSha} (${stagedCount} files).`);
 
     if (isDryRun) {
       console.log('Dry run complete; skipping git push.');
@@ -170,15 +180,13 @@ function main() {
     console.log(`Pushing to ${remoteName} (${targetBranch})...`);
     execFileSync(
       'git',
-      ['--git-dir', gitDir, 'push', remoteName, `${commitSha}:refs/heads/${targetBranch}`, '--force'],
-      { cwd: rootDir, stdio: 'inherit' }
+      ['push', remoteUrl, `HEAD:refs/heads/${targetBranch}`, '--force'],
+      { cwd: tmpRepo, stdio: 'inherit' }
     );
 
     console.log(`\nDeployed successfully! Live URL (once GitHub Pages updates): ${siteUrl}`);
   } finally {
-    if (fs.existsSync(tmpIndex)) {
-      fs.unlinkSync(tmpIndex);
-    }
+    fs.rmSync(tmpRepo, { recursive: true, force: true });
   }
 }
 
