@@ -21,7 +21,7 @@ const rawBase = process.env.VITE_BASE_PATH || '/';
 const basePath = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 const routerBasename = basePath === '/' ? '/' : basePath.replace(/\/+$/, '');
 const siteUrlRaw =
-  process.env.VITE_SITE_URL || `https://pdfpilot.github.io${basePath}`;
+  process.env.VITE_SITE_URL || `https://pdf-pilot.github.io${basePath}`;
 const siteUrl = siteUrlRaw.endsWith('/') ? siteUrlRaw : `${siteUrlRaw}/`;
 
 const ssrMod = await import(pathToFileURL(ssrEntryPath).href);

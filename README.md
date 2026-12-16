@@ -57,11 +57,26 @@ Then open `http://localhost:4173/pdf-pilot/`.
 
 ## Deployment to GitHub Pages
 
-This repository includes [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml):
+### Option 1: Direct Local Deploy (`npm run deploy`)
+
+Deploy directly from your machine to the `gh-pages` branch:
+
+```bash
+npm run deploy
+```
+
+1. [`scripts/deploy-gh-pages.mjs`](scripts/deploy-gh-pages.mjs) inspects your `git remote get-url origin` (or `public/CNAME`):
+   - For `<owner>.github.io` user/organization repositories (such as `Pdf-Pilot/pdf-pilot.github.io`) or custom domains (`public/CNAME`), it automatically builds with `VITE_BASE_PATH=/` and `VITE_SITE_URL=https://pdf-pilot.github.io/` (or your custom domain).
+   - For project repositories (`<owner>/<repo>`), it builds with `VITE_BASE_PATH=/<repo>/` and `VITE_SITE_URL=https://<owner>.github.io/<repo>/`.
+2. It runs `npm run build` (TypeScript check, Vite bundle, SSR pre-render of all routes, `sitemap.xml`, `robots.txt`, `404.html`, OG PNG cards, and `.nojekyll`) and pushes an orphan commit from `dist/` to the `gh-pages` branch without touching your working tree or `main`.
+3. In GitHub repository **Settings → Pages**, set **Source** to **Deploy from a branch**, select **`gh-pages`** and **`/ (root)`**, and click **Save**.
+4. Use `npm run deploy:dry` to verify the exact build config, file count, and orphan commit locally without pushing.
+
+### Option 2: Automated GitHub Actions ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml))
 
 1. Push to `main` (or `master`).
 2. In GitHub repository **Settings → Pages**, set **Source** to **GitHub Actions**.
-3. The workflow automatically sets `VITE_BASE_PATH=/${{ github.event.repository.name }}/` and `VITE_SITE_URL`, builds `dist/` (including `404.html`, `.nojekyll`, `sitemap.xml`, `robots.txt`, and pre-rendered `/tool/<id>/index.html` SEO pages), and deploys to GitHub Pages.
+3. The workflow automatically detects `<owner>.github.io` / `public/CNAME` vs. subpath repositories, builds `dist/`, and deploys to GitHub Pages.
 
 ---
 
