@@ -136,8 +136,8 @@ function main() {
 
     execFileSync(
       'git',
-      ['-c', 'core.autocrlf=false', '--git-dir', gitDir, '--work-tree', distDir, 'add', '-f', '-A'],
-      { cwd: rootDir, env: gitEnv, stdio: 'pipe' }
+      ['-c', 'core.autocrlf=false', '--git-dir', gitDir, '--work-tree', distDir, 'add', '-f', '-A', '.'],
+      { cwd: distDir, env: gitEnv, stdio: 'pipe' }
     );
 
     const fileListRaw = execFileSync(
