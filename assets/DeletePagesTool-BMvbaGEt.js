@@ -1,0 +1,1 @@
+import{t as e}from"./PageSubsetTool-CBSgk4HO.js";import{o as t}from"./index-Thf9McKT.js";var n=t();function r(){return(0,n.jsx)(e,{mode:`delete`})}export{r as default};

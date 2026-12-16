@@ -1,0 +1,1 @@
+import{t as e}from"./VisualOverlayTool-C9dA4rPV.js";import{o as t}from"./index-Thf9McKT.js";var n=t();function r(){return(0,n.jsx)(e,{mode:`edit-hyperlinks`})}export{r as default};

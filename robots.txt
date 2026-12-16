@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /login/
+Disallow: /auth/
+Disallow: /private/
+
+Sitemap: https://pdf-pilot.github.io/sitemap.xml

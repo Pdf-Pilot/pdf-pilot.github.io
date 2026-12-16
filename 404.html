@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex,follow" />
+    <title>Redirecting... | PDF Pilot</title>
+    <script>
+      (function () {
+        var base = "/";
+        var target = window.location.pathname + window.location.search + window.location.hash;
+        try {
+          sessionStorage.setItem('ghp_redirect', target);
+        } catch (e) {}
+        window.location.replace(base);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href="/">PDF Pilot</a>...</p>
+  </body>
+</html>

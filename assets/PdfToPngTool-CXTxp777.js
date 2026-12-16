@@ -1,0 +1,1 @@
+import{t as e}from"./PdfToImagesTool-B-BCo9uv.js";import{o as t}from"./index-Thf9McKT.js";var n=t();function r(){return(0,n.jsx)(e,{toolId:`pdf-to-png`,defaultFormat:`png`})}export{r as default};

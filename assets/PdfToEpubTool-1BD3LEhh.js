@@ -1,0 +1,1 @@
+import{t as e}from"./PdfToTextFormatsTool-CrSiIlu5.js";import{o as t}from"./index-Thf9McKT.js";var n=t();function r(){return(0,n.jsx)(e,{toolId:`pdf-to-epub`,format:`epub`})}export{r as default};

@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://pdf-pilot.github.io/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/blog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/about/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/how-local-processing-works/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/client-side-vs-server-pdf-tools/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/privacy-policy/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/terms/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/contact/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-blank-pages-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/remove-blank-pages-from-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/split-pdf-by-separator/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-booklet-maker/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/crop-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/crop-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/crop-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/crop-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/delete-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/delete-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/delete-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/delete-pdf-pages/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/duplicate-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/extract-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/interleave-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/merge-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/merge-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/merge-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/merge-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/nup-pdf-pages-per-sheet/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/overlay-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/reorder-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/reorder-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/reorder-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/reorder-pdf-pages/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/resize-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/reverse-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/rotate-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/rotate-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/rotate-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/rotate-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/split-pdf-pages-in-half/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/split-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/split-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/split-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/split-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/extract-pdf-attachments/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/extract-images-from-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/extract-pdf-fonts/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/extract-links-from-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-word-docx/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/pdf-to-word-docx/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/pdf-to-word-docx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/pdf-to-word-docx/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-csv/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-epub/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-html/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-jpg/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/pdf-to-jpg/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/pdf-to-jpg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/pdf-to-jpg/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-json/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-markdown/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-png/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-svg/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-text/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-webp/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-images-zip/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/csv-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/eml-email-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/epub-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/excel-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/html-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/images-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/images-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/images-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/images-to-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/markdown-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/powerpoint-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/text-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/word-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/edit-pdf-hyperlinks/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-image-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-shapes-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/stamp-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-text-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/auto-redact-pdf-regex/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/change-pdf-background-color/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/bates-numbering-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/edit-pdf-bookmarks/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/create-pdf-forms/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/edit-pdf-metadata/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/fill-pdf-forms/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/find-and-replace-pdf-text/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/flatten-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/draw-on-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-headers-footers-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/highlight-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-page-numbers-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/add-page-numbers-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/add-page-numbers-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/add-page-numbers-to-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/sign-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/sign-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/sign-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/sign-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-sticky-notes-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/redact-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/redact-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/redact-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/redact-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/watermark-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/watermark-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/watermark-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/watermark-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/whiteout-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-visible-signature-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/verify-pdf-signature/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-sha256-checksum/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/protect-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/protect-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/protect-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/protect-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/sanitize-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/set-pdf-permissions/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/unlock-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/unlock-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/unlock-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/unlock-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/compress-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/compress-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/compress-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/compress-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-to-pdfa/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/downsample-pdf-images/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/grayscale-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/linearize-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/rasterize-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/black-and-white-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/remove-pdf-annotations/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/remove-images-from-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/repair-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/add-barcode-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/deskew-scanned-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/compare-pdfs/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/crop-scan-borders-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/detect-pdf-fonts/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/image-to-text-ocr/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/ocr-pdf-to-text/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/ocr-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/ocr-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/ocr-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/ocr-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-viewer/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/qr-code-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/read-pdf-aloud-tts/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/scan-to-pdf-camera/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/generate-pdf-table-of-contents/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-word-counter/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/batch-process-pdfs/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/compare-pdf-file-sizes/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-page-thumbnails/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-images-roundtrip/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-metadata-info-viewer/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/pdf-split-merge-presets/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/compress-pdf-to-100kb/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/compress-pdf-to-100kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/compress-pdf-to-100kb/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/compress-pdf-to-100kb/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/compress-pdf-to-200kb/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/compress-pdf-to-200kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/compress-pdf-to-200kb/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/compress-pdf-to-200kb/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/compress-pdf-to-50kb/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/compress-pdf-to-1mb/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/unlock-aadhaar-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/unlock-aadhaar-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/unlock-aadhaar-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/unlock-aadhaar-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/resize-pdf-for-exam-form/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/merge-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/merge-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/merge-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/merge-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/compress-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/compress-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/compress-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/compress-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/compress-pdf-to-100kb/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/compress-pdf-to-100kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/compress-pdf-to-100kb/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/compress-pdf-to-100kb/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/compress-pdf-to-200kb/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/compress-pdf-to-200kb/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/compress-pdf-to-200kb/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/compress-pdf-to-200kb/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/split-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/split-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/split-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/split-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/pdf-to-jpg/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/pdf-to-jpg/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/pdf-to-jpg/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/pdf-to-jpg/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/images-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/images-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/images-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/images-to-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/unlock-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/unlock-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/unlock-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/unlock-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/unlock-aadhaar-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/unlock-aadhaar-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/unlock-aadhaar-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/unlock-aadhaar-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/protect-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/protect-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/protect-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/protect-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/ocr-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/ocr-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/ocr-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/ocr-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/rotate-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/rotate-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/rotate-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/rotate-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/delete-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/delete-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/delete-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/delete-pdf-pages/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/reorder-pdf-pages/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/reorder-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/reorder-pdf-pages/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/reorder-pdf-pages/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/sign-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/sign-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/sign-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/sign-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/watermark-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/watermark-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/watermark-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/watermark-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/redact-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/redact-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/redact-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/redact-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/add-page-numbers-to-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/add-page-numbers-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/add-page-numbers-to-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/add-page-numbers-to-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/pdf-to-word-docx/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/pdf-to-word-docx/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/pdf-to-word-docx/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/pdf-to-word-docx/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/hi/crop-pdf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pdf-pilot.github.io/crop-pdf/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://pdf-pilot.github.io/hi/crop-pdf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pdf-pilot.github.io/crop-pdf/" />
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/blog/how-to-compress-pdf-without-losing-quality/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/blog/how-to-merge-pdfs-on-android/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/blog/is-it-safe-to-use-online-pdf-tools/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/blog/how-to-reduce-pdf-size-for-exam-form-upload/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://pdf-pilot.github.io/blog/how-to-unlock-aadhaar-pdf-and-bank-statements-safely/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+</urlset>

@@ -1,0 +1,1 @@
+import{t as e}from"./UnavailableOfflineNotice-B5c_mvWF.js";import{o as t}from"./index-Thf9McKT.js";var n=t();function r(){return(0,n.jsx)(e,{formatLabel:`PowerPoint (.ppt / .pptx)`})}export{r as default};
