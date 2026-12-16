@@ -72,7 +72,7 @@ export function HowLocalProcessingPage() {
         Technical Privacy Architecture
       </div>
       <h1 className="text-3xl font-extrabold tracking-tight">
-        How &ldquo;Your Files Never Leave Your Device&rdquo; Actually Works
+        How Local Browser Processing Works
       </h1>
       <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
         <h2 className="text-lg font-bold text-slate-900 dark:text-white">

@@ -18,7 +18,7 @@ export default defineConfig({
         name: 'PDF Pilot — Client-Side PDF Tools',
         short_name: 'PDF Pilot',
         description:
-          '100% client-side, private, offline PDF Pilot suite. Your files never leave your device.',
+          '100% client-side, private, offline PDF Pilot suite running locally in your browser.',
         theme_color: '#2563eb',
         background_color: '#0f172a',
         display: 'standalone',

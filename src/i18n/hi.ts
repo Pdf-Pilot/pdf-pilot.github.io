@@ -1,9 +1,8 @@
 export const hi = {
   appName: 'PDF पायलट',
   tagline: '100% ब्राउज़र-आधारित, निजी और ऑफ़लाइन PDF टूल्स',
-  privacyBanner:
-    'आपकी फ़ाइलें कभी भी आपके डिवाइस से बाहर नहीं जातीं। सब कुछ सीधे आपके ब्राउज़र में WebAssembly और Web Workers से चलता है — कोई अपलोड नहीं, कोई सर्वर नहीं।',
-  privacyShort: 'आपकी फ़ाइलें कभी आपके डिवाइस से बाहर नहीं जातीं',
+  privacyBanner: '100% ब्राउज़र-आधारित ऑफ़लाइन PDF टूल्स।',
+  privacyShort: 'ऑफ़लाइन PDF टूल्स',
   searchPlaceholder: '100+ PDF टूल्स खोजें (मर्ज, कंप्रेस, OCR, पासवर्ड...)',
   allTools: 'सभी टूल्स',
   popularTools: 'लोकप्रिय टूल्स',
@@ -43,8 +42,7 @@ export const hi = {
   darkMode: 'डार्क मोड',
   lightMode: 'लाइट मोड',
   languageLabel: 'English',
-  footerLicenseNotice:
-    'पूर्णतः मुफ़्त और ओपन-सोर्स लाइब्रेरीज़ से निर्मित: Ghostscript (AGPL-3.0-or-later), QPDF (Apache-2.0), PDF.js (Apache-2.0), @cantoo/pdf-lib (MIT), और Tesseract.js (Apache-2.0)।',
+  footerLicenseNotice: '',
   viewLicensesAndSource: 'लाइसेंस और सोर्स कोड देखें',
   categories: {
     organize: 'व्यवस्थित करें',

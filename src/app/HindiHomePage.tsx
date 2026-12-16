@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { HINDI_TOOL_PAGES } from '../seo/hindiPages';
-import { PrivacyBanner } from '../components/PrivacyBanner';
 import { SeoHead } from './SeoHead';
 import { buildCanonicalUrl } from '../utils/assets';
 
@@ -40,8 +39,6 @@ export function HindiHomePage() {
           Switch to English (104 Tools)
         </Link>
       </div>
-
-      <PrivacyBanner />
 
       <section className="space-y-4">
         <h2 className="text-lg font-bold">

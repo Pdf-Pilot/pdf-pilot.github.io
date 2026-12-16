@@ -16,7 +16,6 @@ import {
 import { useAppStore } from '../store/useAppStore';
 import { useI18n } from '../i18n';
 import { ErrorBoundary } from '../components/ErrorBoundary';
-import { PrivacyBanner } from '../components/PrivacyBanner';
 import { ToolIcon } from '../components/ToolIcon';
 import { ToolCard } from '../components/ToolCard';
 import { SeoHead } from './SeoHead';
@@ -209,8 +208,6 @@ export function ToolPage() {
           </p>
         </div>
       </header>
-
-      <PrivacyBanner compact={false} />
 
       <section aria-label={`${tool.name} interactive workspace`}>
         <ErrorBoundary>

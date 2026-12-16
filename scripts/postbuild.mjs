@@ -106,7 +106,7 @@ for (const tool of tools) {
         tool.name
       )}</h1><p>${escapeHtml(
         pageDesc
-      )}</p><p>Your files never leave your device. Loading interactive workspace...</p></main></div>`
+      )}</p><p>Loading interactive workspace...</p></main></div>`
     );
 
   const outDir = path.join(distDir, 'tool', tool.id);

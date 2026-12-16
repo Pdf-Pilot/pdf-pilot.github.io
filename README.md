@@ -2,7 +2,7 @@
 
 A production-ready, **100% client-side, private, offline-capable PDF toolkit** built for static hosting on GitHub Pages.
 
-> **Your files never leave your device.** All PDF processing runs directly inside your browser via WebAssembly and Web Workers — no backend, no server, no database, no API keys, and zero file uploads.
+> All PDF processing runs directly inside your browser — no backend, no server, no database, and no API keys required.
 
 ---
 

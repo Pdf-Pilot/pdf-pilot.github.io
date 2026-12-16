@@ -198,7 +198,7 @@ const CURATED_OVERRIDES: Partial<Record<string, Partial<ToolSeoContent>>> = {
       {
         question: 'Are my documents uploaded to Ghostscript servers?',
         answer:
-          'Never. Ghostscript runs locally in an isolated browser Web Worker using an in-memory virtual filesystem, so your files never leave your device.',
+          'Never. Ghostscript runs locally in an isolated browser Web Worker using an in-memory virtual filesystem, keeping documents strictly inside your browser tab.',
       },
       {
         question: 'Which preset should I choose for resumes and official forms?',

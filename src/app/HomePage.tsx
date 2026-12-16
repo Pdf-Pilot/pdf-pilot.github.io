@@ -8,7 +8,6 @@ import {
   getToolById,
 } from '../tools/registry';
 import type { ToolCategory } from '../tools/types';
-import { PrivacyBanner } from '../components/PrivacyBanner';
 import { ToolCard } from '../components/ToolCard';
 import { useAppStore } from '../store/useAppStore';
 import { useI18n } from '../i18n';
@@ -92,7 +91,6 @@ export function HomePage() {
             {t.tagline}
           </h1>
         </div>
-        <PrivacyBanner />
 
         <div className="relative">
           <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />

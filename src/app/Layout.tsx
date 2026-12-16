@@ -6,7 +6,6 @@ import {
   Languages,
   Moon,
   Scale,
-  ShieldCheck,
   Sun,
 } from 'lucide-react';
 import { useAppStore } from '../store/useAppStore';
@@ -69,10 +68,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
               </span>
               <span>{t.appName}</span>
             </Link>
-            <span className="hidden items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-medium text-emerald-800 md:inline-flex dark:border-emerald-900/60 dark:bg-emerald-950/50 dark:text-emerald-300">
-              <ShieldCheck className="h-3.5 w-3.5" />
-              {t.privacyShort}
-            </span>
           </div>
 
           <nav
@@ -145,9 +140,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <div className="space-y-1">
             <p className="font-medium text-slate-800 dark:text-slate-200">
-              {t.appName} — 100% Client-Side, Open Source (AGPL-3.0-or-later)
+              &copy; {new Date().getFullYear()} {t.appName}. All rights reserved.
             </p>
-            <p className="max-w-3xl leading-relaxed">{t.footerLicenseNotice}</p>
           </div>
           <div className="flex shrink-0 flex-wrap items-center gap-3">
             <Link to="/blog/" className="hover:underline">
@@ -155,12 +149,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </Link>
             <Link to="/hi/" className="hover:underline">
               हिन्दी
-            </Link>
-            <Link to="/how-local-processing-works/" className="hover:underline">
-              How It Works
-            </Link>
-            <Link to="/client-side-vs-server-pdf-tools/" className="hover:underline">
-              Local vs Cloud
             </Link>
             <Link to="/about/" className="hover:underline">
               About
@@ -184,24 +172,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
               className="inline-flex items-center gap-1.5 font-medium text-blue-600 hover:underline dark:text-blue-400"
             >
               <Scale className="h-3.5 w-3.5" />
-              {t.viewLicensesAndSource}
+              {t.licenses}
             </Link>
-            <a
-              href="https://github.com/ArtifexSoftware/ghostpdl"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:underline"
-            >
-              Ghostscript Source
-            </a>
-            <a
-              href="https://github.com/qpdf/qpdf"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:underline"
-            >
-              QPDF Source
-            </a>
           </div>
         </div>
       </footer>

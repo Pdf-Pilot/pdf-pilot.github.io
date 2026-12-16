@@ -1,9 +1,8 @@
 export const en = {
   appName: 'PDF Pilot',
   tagline: '100% Client-Side, Private & Offline PDF Tools',
-  privacyBanner:
-    'Your files never leave your device. Everything runs locally in your browser via WebAssembly and Web Workers — zero uploads, zero servers, zero tracking.',
-  privacyShort: 'Your files never leave your device',
+  privacyBanner: '100% browser-based local PDF tools.',
+  privacyShort: 'Offline PDF tools',
   searchPlaceholder: 'Search 100+ PDF tools (merge, compress, OCR, redact, AES-256...)',
   allTools: 'All Tools',
   popularTools: 'Popular Tools',
@@ -43,8 +42,7 @@ export const en = {
   darkMode: 'Dark mode',
   lightMode: 'Light mode',
   languageLabel: 'हिन्दी',
-  footerLicenseNotice:
-    'Built exclusively with free, open-source libraries including Ghostscript (AGPL-3.0-or-later), QPDF (Apache-2.0), PDF.js (Apache-2.0), @cantoo/pdf-lib (MIT), and Tesseract.js (Apache-2.0).',
+  footerLicenseNotice: '',
   viewLicensesAndSource: 'View Licenses & Source Code',
   categories: {
     organize: 'Organize',

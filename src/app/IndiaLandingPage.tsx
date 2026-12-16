@@ -2,7 +2,6 @@ import { Suspense, lazy, useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ChevronRight, ShieldCheck } from 'lucide-react';
 import { ErrorBoundary } from '../components/ErrorBoundary';
-import { PrivacyBanner } from '../components/PrivacyBanner';
 import { ToolCard } from '../components/ToolCard';
 import { SeoHead } from './SeoHead';
 import { getIndiaLandingBySlug } from '../seo/indiaPages';
@@ -126,8 +125,6 @@ export function IndiaLandingPage({ forcedSlug }: { forcedSlug?: string } = {}) {
           {spec.lead}
         </p>
       </header>
-
-      <PrivacyBanner />
 
       <section aria-label="Interactive PDF workspace">
         <ErrorBoundary>

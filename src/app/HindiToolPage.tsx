@@ -2,7 +2,6 @@ import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ChevronRight, ShieldCheck } from 'lucide-react';
 import { ErrorBoundary } from '../components/ErrorBoundary';
-import { PrivacyBanner } from '../components/PrivacyBanner';
 import { SeoHead } from './SeoHead';
 import { HINDI_TOOL_PAGES, getHindiToolBySlug } from '../seo/hindiPages';
 import { getToolById } from '../tools/registry';
@@ -135,8 +134,6 @@ export function HindiToolPage() {
           {spec.lead}
         </p>
       </header>
-
-      <PrivacyBanner />
 
       <section aria-label={`${spec.h1} कार्यक्षेत्र`}>
         <ErrorBoundary>
