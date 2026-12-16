@@ -73,16 +73,44 @@ export function HomePage() {
           { lang: 'hi', path: '/hi/' },
           { lang: 'x-default', path: '/' },
         ]}
-        jsonLd={{
-          '@context': 'https://schema.org',
-          '@type': 'WebApplication',
-          name: 'PDF Pilot',
-          description:
-            '100% client-side, private, offline PDF toolkit running in your browser via WebAssembly.',
-          applicationCategory: 'UtilitiesApplication',
-          operatingSystem: 'Any',
-          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-        }}
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            '@id': 'https://pdf-pilot.github.io/#organization',
+            name: 'PDF Pilot',
+            url: 'https://pdf-pilot.github.io/',
+            logo: 'https://pdf-pilot.github.io/favicon.svg',
+            founder: {
+              '@type': 'Person',
+              name: 'Khushwinder',
+              url: 'https://khushwinder-dev.github.io/',
+            },
+            sameAs: ['https://khushwinder-dev.github.io/'],
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'WebSite',
+            '@id': 'https://pdf-pilot.github.io/#website',
+            name: 'PDF Pilot',
+            url: 'https://pdf-pilot.github.io/',
+            inLanguage: 'en',
+            publisher: { '@id': 'https://pdf-pilot.github.io/#organization' },
+          },
+          {
+            '@context': 'https://schema.org',
+            '@type': 'WebApplication',
+            '@id': 'https://pdf-pilot.github.io/#webapp',
+            name: 'PDF Pilot',
+            url: 'https://pdf-pilot.github.io/',
+            description:
+              '100% client-side, private, offline PDF toolkit running in your browser via WebAssembly.',
+            applicationCategory: 'UtilitiesApplication',
+            operatingSystem: 'Any',
+            publisher: { '@id': 'https://pdf-pilot.github.io/#organization' },
+            offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+          },
+        ]}
       />
 
       <section className="space-y-4">

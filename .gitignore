@@ -3,4 +3,10 @@ dist
 dist-ssr
 public/engines
 .DS_Store
+.env
 *.local
+
+# Google Search Console credentials & tokens
+gsc-credentials.json
+gsc-token.json
+client_secret*.json

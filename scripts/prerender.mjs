@@ -226,6 +226,12 @@ fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemap, 'utf8');
 
 const robots = `User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /login/
+Disallow: /auth/
+Disallow: /private/
 
 Sitemap: ${siteUrl}sitemap.xml
 `;
