@@ -2,11 +2,11 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Download,
-  FileText,
   Languages,
   Moon,
   Sun,
 } from 'lucide-react';
+import { BrandLogo } from '../components/BrandLogo';
 import { useAppStore } from '../store/useAppStore';
 import { useI18n } from '../i18n';
 
@@ -60,12 +60,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-3">
             <Link
               to="/"
-              className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white"
+              className="group flex items-center gap-2.5 text-lg font-extrabold tracking-tight text-slate-900 dark:text-white"
             >
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-white shadow-xs">
-                <FileText className="h-5 w-5" />
+              <BrandLogo className="h-9 w-9 shrink-0 shadow-xs transition-transform duration-150 group-hover:scale-105" />
+              <span>
+                PDF <span className="text-blue-600 dark:text-sky-400">{language === 'hi' ? 'पायलट' : 'Pilot'}</span>
               </span>
-              <span>{t.appName}</span>
             </Link>
           </div>
 
