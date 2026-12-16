@@ -8,14 +8,14 @@ export function BlogIndexPage() {
   return (
     <div className="mx-auto max-w-5xl space-y-10">
       <SeoHead
-        title="PDF Guides & Tutorials – Privacy, Compression & Exams | PDF Toolkit"
+        title="PDF Guides & Tutorials – Privacy, Compression & Exams | PDF Pilot"
         description="Practical step-by-step guides on compressing PDFs for Indian exam portals, merging on Android, true redaction, and browser privacy. 100% private, runs in your browser."
         routePath="/blog/"
         ogImagePath="og/default.png"
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'Blog',
-          name: 'PDF Toolkit Guides',
+          name: 'PDF Pilot Guides',
           url: buildCanonicalUrl('/blog/'),
         }}
       />

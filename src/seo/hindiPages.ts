@@ -246,7 +246,7 @@ export const HINDI_TOOL_PAGES: HindiToolPageSpec[] = HINDI_SEEDS.map((s) => ({
   enRoute: s.enRoute || `/${s.slug}/`,
   toolId: s.toolId,
   presetTargetKb: s.presetTargetKb,
-  seoTitle: `${s.titleShort} | PDF Toolkit`,
+  seoTitle: `${s.titleShort} | PDF Pilot`,
   metaDescription: s.desc,
   h1: s.h1,
   lead: s.desc,

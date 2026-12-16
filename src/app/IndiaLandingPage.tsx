@@ -50,7 +50,7 @@ export function IndiaLandingPage({ forcedSlug }: { forcedSlug?: string } = {}) {
           {
             '@context': 'https://schema.org',
             '@type': 'SoftwareApplication',
-            name: `${spec.h1} — PDF Toolkit`,
+            name: `${spec.h1} — PDF Pilot`,
             description: spec.metaDescription,
             url: canonicalUrl,
             applicationCategory: 'UtilitiesApplication',
@@ -64,7 +64,7 @@ export function IndiaLandingPage({ forcedSlug }: { forcedSlug?: string } = {}) {
               {
                 '@type': 'ListItem',
                 position: 1,
-                name: 'PDF Toolkit',
+                name: 'PDF Pilot',
                 item: buildCanonicalUrl('/'),
               },
               {

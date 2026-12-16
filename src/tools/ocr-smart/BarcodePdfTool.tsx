@@ -12,7 +12,7 @@ export default function BarcodePdfTool() {
     usePdfFile('barcode-pdf');
   const runner = useWorkerRunner<Uint8Array>();
 
-  const [value, setValue] = useState('PDF-TOOLKIT-2026');
+  const [value, setValue] = useState('PDF-PILOT-2026');
   const [format, setFormat] = useState<'CODE128' | 'CODE39' | 'EAN13' | 'UPC'>('CODE128');
   const [pageNum, setPageNum] = useState(1);
   const [corner, setCorner] = useState<'bottom-right' | 'bottom-left' | 'top-right'>('bottom-right');

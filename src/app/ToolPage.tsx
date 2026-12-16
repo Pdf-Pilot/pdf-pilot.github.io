@@ -51,7 +51,7 @@ export function ToolPage() {
     return (
       <div className="mx-auto max-w-xl space-y-4 rounded-2xl border border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
         <SeoHead
-          title="Tool Not Found | PDF Toolkit"
+          title="Tool Not Found | PDF Pilot"
           description="The requested PDF tool could not be found. Browse all 100% client-side offline PDF tools."
           routePath="/"
           noindex
@@ -100,7 +100,7 @@ export function ToolPage() {
           {
             '@context': 'https://schema.org',
             '@type': 'SoftwareApplication',
-            name: `${tool.name} — PDF Toolkit`,
+            name: `${tool.name} — PDF Pilot`,
             description: seo.metaDescription,
             url: canonicalUrl,
             applicationCategory: 'UtilitiesApplication',
@@ -115,7 +115,7 @@ export function ToolPage() {
               {
                 '@type': 'ListItem',
                 position: 1,
-                name: 'PDF Toolkit',
+                name: 'PDF Pilot',
                 item: buildCanonicalUrl('/'),
               },
               {

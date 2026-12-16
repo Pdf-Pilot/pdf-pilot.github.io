@@ -100,7 +100,7 @@ addRow(
   'Informational / Commercial Investigation'
 );
 
-const md = `# PDF Toolkit — Master Keyword Map & Content Matrix
+const md = `# PDF Pilot — Master Keyword Map & Content Matrix
 
 > **Rules Followed**:
 > - Exactly **one primary keyword per URL** (${rows.length} unique URLs, zero keyword cannibalization).

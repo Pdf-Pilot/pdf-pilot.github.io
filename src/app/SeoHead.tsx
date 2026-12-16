@@ -112,7 +112,7 @@ export function SeoHead({
     upsertCanonical(canonicalUrl);
 
     upsertMeta('property', 'og:type', ogType);
-    upsertMeta('property', 'og:site_name', 'PDF Toolkit');
+    upsertMeta('property', 'og:site_name', 'PDF Pilot');
     upsertMeta('property', 'og:title', title);
     upsertMeta('property', 'og:description', description);
     upsertMeta('property', 'og:url', canonicalUrl);

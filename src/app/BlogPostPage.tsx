@@ -14,7 +14,7 @@ export function BlogPostPage() {
     return (
       <div className="mx-auto max-w-xl space-y-4 rounded-2xl border border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
         <SeoHead
-          title="Article Not Found | PDF Toolkit"
+          title="Article Not Found | PDF Pilot"
           description="The requested guide could not be found."
           routePath="/blog/"
           noindex
@@ -45,7 +45,7 @@ export function BlogPostPage() {
             description: post.metaDescription,
             datePublished: post.publishedAt,
             author: { '@type': 'Organization', name: post.author },
-            publisher: { '@type': 'Organization', name: 'PDF Toolkit' },
+            publisher: { '@type': 'Organization', name: 'PDF Pilot' },
             mainEntityOfPage: canonical,
           },
           {
@@ -55,7 +55,7 @@ export function BlogPostPage() {
               {
                 '@type': 'ListItem',
                 position: 1,
-                name: 'PDF Toolkit',
+                name: 'PDF Pilot',
                 item: buildCanonicalUrl('/'),
               },
               {

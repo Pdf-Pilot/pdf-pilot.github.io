@@ -1,4 +1,4 @@
-# PDF Toolkit
+# PDF Pilot
 
 A production-ready, **100% client-side, private, offline-capable PDF toolkit** built for static hosting on GitHub Pages.
 
@@ -36,22 +36,22 @@ npm run dev
 
 ### Production Build & Subpath Testing
 
-To test locally under a GitHub Pages subpath such as `/pdf-toolkit/`:
+To test locally under a GitHub Pages subpath such as `/pdf-pilot/`:
 
 ```powershell
 # PowerShell (Windows)
-$env:VITE_BASE_PATH="/pdf-toolkit/"
+$env:VITE_BASE_PATH="/pdf-pilot/"
 npm run build
 npm run preview
 ```
 
 ```bash
 # Bash / macOS / Linux
-VITE_BASE_PATH=/pdf-toolkit/ npm run build
+VITE_BASE_PATH=/pdf-pilot/ npm run build
 npm run preview
 ```
 
-Then open `http://localhost:4173/pdf-toolkit/`.
+Then open `http://localhost:4173/pdf-pilot/`.
 
 ---
 
@@ -67,7 +67,7 @@ This repository includes [`.github/workflows/deploy.yml`](.github/workflows/depl
 
 ## Open Source Libraries & Licenses
 
-PDF Toolkit is built exclusively with free, open-source software. Because Ghostscript WASM is licensed under **AGPL-3.0-or-later**, this project as a whole is distributed under **AGPL-3.0-or-later**. **MuPDF is not used.**
+PDF Pilot is built exclusively with free, open-source software. Because Ghostscript WASM is licensed under **AGPL-3.0-or-later**, this project as a whole is distributed under **AGPL-3.0-or-later**. **MuPDF is not used.**
 
 | Library | Role | License | Upstream Source |
 | --- | --- | --- | --- |

@@ -21,13 +21,13 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'how-to-compress-pdf-without-losing-quality',
     route: '/blog/how-to-compress-pdf-without-losing-quality/',
     title: 'How to Compress a PDF Without Losing Quality (And Without Uploading)',
-    seoTitle: 'How to Compress a PDF Without Losing Quality | PDF Toolkit',
+    seoTitle: 'How to Compress a PDF Without Losing Quality | PDF Pilot',
     metaDescription:
       'Learn how Ghostscript shrinks bloated scanned PDFs by 50–85% while keeping text razor sharp. 100% private, runs in your browser.',
     primaryKeyword: 'how to compress pdf without losing quality',
     publishedAt: '2026-12-16',
     readingTime: '4 min read',
-    author: 'PDF Toolkit Engineering',
+    author: 'PDF Pilot Engineering',
     relatedToolRoutes: [
       '/compress-pdf/',
       '/compress-pdf-to-100kb/',
@@ -44,7 +44,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Choosing the right Ghostscript DPI preset',
         paragraphs: [
-          'Using Ghostscript 10 compiled to WebAssembly inside PDF Toolkit, you can pick the exact balance between file size and readability:',
+          'Using Ghostscript 10 compiled to WebAssembly inside PDF Pilot, you can pick the exact balance between file size and readability:',
         ],
         bullets: [
           'Printer (300 DPI): Best for brochures and print proofs where photo grain matters.',
@@ -65,20 +65,20 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'how-to-merge-pdfs-on-android',
     route: '/blog/how-to-merge-pdfs-on-android/',
     title: 'How to Merge PDFs on Android Free Without Installing Apps',
-    seoTitle: 'How to Merge PDFs on Android Free – No App | PDF Toolkit',
+    seoTitle: 'How to Merge PDFs on Android Free – No App | PDF Pilot',
     metaDescription:
       'Step-by-step guide to combining multiple PDFs on Android Chrome without installing bloatware or uploading files. 100% private, runs in your browser.',
     primaryKeyword: 'how to merge pdfs on android',
     publishedAt: '2026-12-16',
     readingTime: '3 min read',
-    author: 'PDF Toolkit Engineering',
+    author: 'PDF Pilot Engineering',
     relatedToolRoutes: ['/merge-pdf/', '/images-to-pdf/', '/reorder-pdf-pages/'],
     sections: [
       {
         heading: 'Skip Play Store adware and cloud upload queues',
         paragraphs: [
           'Many Android PDF combiner apps ask for broad storage permissions, inject watermarks, or push weekly subscriptions—while online combiners upload your personal documents over mobile data.',
-          'With PDF Toolkit in Android Chrome, you can merge PDFs directly inside your browser tab, and even install it as a lightweight Progressive Web App (PWA) for offline use.',
+          'With PDF Pilot in Android Chrome, you can merge PDFs directly inside your browser tab, and even install it as a lightweight Progressive Web App (PWA) for offline use.',
         ],
       },
       {
@@ -97,13 +97,13 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'is-it-safe-to-use-online-pdf-tools',
     route: '/blog/is-it-safe-to-use-online-pdf-tools/',
     title: 'Is It Safe to Use Online PDF Tools? What Actually Happens to Your Files',
-    seoTitle: 'Is It Safe to Use Online PDF Tools? Privacy Guide | PDF Toolkit',
+    seoTitle: 'Is It Safe to Use Online PDF Tools? Privacy Guide | PDF Pilot',
     metaDescription:
       'Understand the privacy risks of server-based PDF websites vs 100% client-side WebAssembly tools and how to verify zero uploads in DevTools.',
     primaryKeyword: 'is it safe to use online pdf tools',
     publishedAt: '2026-12-16',
     readingTime: '5 min read',
-    author: 'PDF Toolkit Engineering',
+    author: 'PDF Pilot Engineering',
     relatedToolRoutes: [
       '/how-local-processing-works/',
       '/redact-pdf/',
@@ -124,7 +124,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
         bullets: [
           'Verify it yourself: Open Chrome DevTools (F12) → Network tab while running Merge or Compress—you will see zero POST requests carrying your PDF.',
-          'Airplane Mode test: Once PDF Toolkit loads once, turn off Wi-Fi or mobile data and run Merge, Split, or AES-256 Encrypt completely offline.',
+          'Airplane Mode test: Once PDF Pilot loads once, turn off Wi-Fi or mobile data and run Merge, Split, or AES-256 Encrypt completely offline.',
         ],
       },
     ],
@@ -133,13 +133,13 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'how-to-reduce-pdf-size-for-exam-form-upload',
     route: '/blog/how-to-reduce-pdf-size-for-exam-form-upload/',
     title: 'How to Reduce PDF Size to 100KB or 200KB for Indian Exam Form Uploads',
-    seoTitle: 'Reduce PDF Size for Exam Form Upload (100KB/200KB) | PDF Toolkit',
+    seoTitle: 'Reduce PDF Size for Exam Form Upload (100KB/200KB) | PDF Pilot',
     metaDescription:
       'Practical guide for SSC, UPSC, NTA JEE/NEET, and IBPS candidates to resize and compress marksheets and certificates under 100KB or 200KB locally.',
     primaryKeyword: 'how to reduce pdf size for exam form upload',
     publishedAt: '2026-12-16',
     readingTime: '4 min read',
-    author: 'PDF Toolkit Engineering',
+    author: 'PDF Pilot Engineering',
     relatedToolRoutes: [
       '/compress-pdf-to-100kb/',
       '/compress-pdf-to-200kb/',
@@ -174,13 +174,13 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'how-to-unlock-aadhaar-pdf-and-bank-statements-safely',
     route: '/blog/how-to-unlock-aadhaar-pdf-and-bank-statements-safely/',
     title: 'How to Unlock e-Aadhaar and Bank Statement PDFs Safely Without Uploading',
-    seoTitle: 'Unlock Aadhaar & Bank Statement PDFs Safely | PDF Toolkit',
+    seoTitle: 'Unlock Aadhaar & Bank Statement PDFs Safely | PDF Pilot',
     metaDescription:
       'Learn standard UIDAI e-Aadhaar password rules and how to permanently remove PDF passwords inside your browser using QPDF WebAssembly.',
     primaryKeyword: 'how to unlock aadhaar pdf safely',
     publishedAt: '2026-12-16',
     readingTime: '3 min read',
-    author: 'PDF Toolkit Engineering',
+    author: 'PDF Pilot Engineering',
     relatedToolRoutes: [
       '/unlock-aadhaar-pdf/',
       '/redact-pdf/',
@@ -196,7 +196,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: 'Why you should never type your Aadhaar password on cloud websites',
         paragraphs: [
-          'Sending both your Aadhaar PDF and its decryption password to a remote server hands over full access to your identity document. PDF Toolkit uses QPDF compiled to WebAssembly so decryption runs strictly inside your browser tab.',
+          'Sending both your Aadhaar PDF and its decryption password to a remote server hands over full access to your identity document. PDF Pilot uses QPDF compiled to WebAssembly so decryption runs strictly inside your browser tab.',
         ],
         bullets: [
           'Open Unlock Aadhaar PDF and load the file locally.',

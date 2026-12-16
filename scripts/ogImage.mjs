@@ -172,7 +172,7 @@ export function generateOgPng(outPath, { title, badge, accentRgb = [37, 99, 235]
     4,
     [148, 163, 184]
   );
-  drawText(rgba, width, height, 'PDF TOOLKIT', 80, 535, 5, [96, 165, 250]);
+  drawText(rgba, width, height, 'PDF PILOT', 80, 535, 5, [96, 165, 250]);
 
   // Encode PNG scanlines (filter byte 0 per row)
   const raw = Buffer.alloc(height * (1 + width * 4));

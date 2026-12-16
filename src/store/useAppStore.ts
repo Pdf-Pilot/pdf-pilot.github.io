@@ -103,7 +103,7 @@ export const useAppStore = create<AppState>()(
         })),
     }),
     {
-      name: 'pdf-toolkit-storage-v1',
+      name: 'pdf-pilot-storage-v1',
       partialize: (state) => ({
         theme: state.theme,
         language: state.language,

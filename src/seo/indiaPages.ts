@@ -23,7 +23,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
     slug: 'compress-pdf-to-100kb',
     route: '/compress-pdf-to-100kb/',
     hindiRoute: '/hi/compress-pdf-to-100kb/',
-    seoTitle: 'Compress PDF to 100KB Free No Upload | PDF Toolkit',
+    seoTitle: 'Compress PDF to 100KB Online – No Upload | PDF Pilot',
     metaDescription:
       'Reduce PDF size under 100KB for SSC, UPSC, PAN, and Passport portals cleanly without blurring text. 100% private, runs in your browser offline.',
     h1: 'Compress PDF to 100KB Online Free (No Upload)',
@@ -61,7 +61,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
     ],
     whyUseParagraphs: [
       'Indian recruitment and e-governance portals such as SSC, UPSC, IBPS, NTA, and state scholarship websites frequently enforce a strict 100 KB ceiling on uploaded PDFs. Uploading Aadhaar cards, 10th/12th marksheets, or income certificates to unknown compression websites exposes personal identity documents to remote servers.',
-      'PDF Toolkit runs Ghostscript 10 inside a local Web Worker directly on your device. Target Size mode steps through 140 DPI, 100 DPI, 72 DPI, and optional 55 DPI grayscale until your PDF cleanly passes the 100 KB portal limit—without watermarks or server queues.',
+      'PDF Pilot runs Ghostscript 10 inside a local Web Worker directly on your device. Target Size mode steps through 140 DPI, 100 DPI, 72 DPI, and optional 55 DPI grayscale until your PDF cleanly passes the 100 KB portal limit—without watermarks or server queues.',
     ],
     faqs: [
       {
@@ -96,7 +96,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
     slug: 'compress-pdf-to-200kb',
     route: '/compress-pdf-to-200kb/',
     hindiRoute: '/hi/compress-pdf-to-200kb/',
-    seoTitle: 'Compress PDF to 200KB Free No Upload | PDF Toolkit',
+    seoTitle: 'Compress PDF to 200KB Online – No Upload | PDF Pilot',
     metaDescription:
       'Shrink PDF documents under 200KB for college admissions, DigiLocker, and scholarship portals fast. 100% private, runs in your browser offline.',
     h1: 'Compress PDF to 200KB Online Free',
@@ -134,7 +134,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
     ],
     whyUseParagraphs: [
       'A 200 KB limit is one of the most common upload thresholds across NTA, state CET counseling, AICTE scholarships, and Indian banking KYC portals. Multi-page mobile scans easily hit 2 MB to 8 MB, causing instant upload rejections.',
-      'With PDF Toolkit, Ghostscript WebAssembly optimizes duplicate resources, compresses fonts, and downsamples embedded photos inside your browser so your personal records never leave your phone or PC.',
+      'With PDF Pilot, Ghostscript WebAssembly optimizes duplicate resources, compresses fonts, and downsamples embedded photos inside your browser so your personal records never leave your phone or PC.',
     ],
     faqs: [
       {
@@ -168,7 +168,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
   {
     slug: 'compress-pdf-to-50kb',
     route: '/compress-pdf-to-50kb/',
-    seoTitle: 'Compress PDF to 50KB Free – No Upload | PDF Toolkit',
+    seoTitle: 'Compress PDF to 50KB Online – No Upload | PDF Pilot',
     metaDescription:
       'Reduce single-page PDFs cleanly under 50KB for strict government, RRB, and exam form upload portals. 100% private, runs in your browser offline.',
     h1: 'Compress PDF to 50KB for Form Upload Online Free',
@@ -239,7 +239,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
   {
     slug: 'compress-pdf-to-1mb',
     route: '/compress-pdf-to-1mb/',
-    seoTitle: 'Compress PDF to 1MB Online – No Upload | PDF Toolkit',
+    seoTitle: 'Compress PDF to 1MB Free – No Upload Tool | PDF Pilot',
     metaDescription:
       'Reduce large scanned PDF files under 1MB while keeping crisp color, stamps, and vector text intact. 100% private, runs in your browser offline.',
     h1: 'Compress PDF to 1MB Online Free',
@@ -311,7 +311,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
     slug: 'unlock-aadhaar-pdf',
     route: '/unlock-aadhaar-pdf/',
     hindiRoute: '/hi/unlock-aadhaar-pdf/',
-    seoTitle: 'Unlock Aadhaar and Bank PDF Free Online | PDF Toolkit',
+    seoTitle: 'Unlock Aadhaar and Bank PDF Online Free | PDF Pilot',
     metaDescription:
       'Remove passwords from e-Aadhaar and bank statement PDFs locally via QPDF with zero privacy risk. 100% private, runs in your browser with no upload.',
     h1: 'Unlock e-Aadhaar & Bank Statement PDF Online Free',
@@ -348,7 +348,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
     ],
     whyUseParagraphs: [
       'Indian portals and print shops routinely reject password-protected e-Aadhaar PDFs and bank statements. Yet uploading your Aadhaar PDF and typing your personal password onto a random cloud website is a severe privacy risk.',
-      'PDF Toolkit decrypts your e-Aadhaar or bank PDF 100% inside your browser using QPDF compiled to WebAssembly. Once unlocked, you can also permanently mask or redact sensitive digits using True Redaction or compress it below 100 KB offline.',
+      'PDF Pilot decrypts your e-Aadhaar or bank PDF 100% inside your browser using QPDF compiled to WebAssembly. Once unlocked, you can also permanently mask or redact sensitive digits using True Redaction or compress it below 100 KB offline.',
     ],
     faqs: [
       {
@@ -382,7 +382,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
   {
     slug: 'resize-pdf-for-exam-form',
     route: '/resize-pdf-for-exam-form/',
-    seoTitle: 'Resize PDF for Exam Forms Online Free | PDF Toolkit',
+    seoTitle: 'Resize PDF Pages for Exam Forms Online Free | PDF Pilot',
     metaDescription:
       'Resize PDF pages cleanly to A4 and optimize below 100KB or 200KB for SSC, UPSC, NTA, and IBPS forms. 100% private, runs in your browser offline.',
     h1: 'Resize & Optimize PDF for Indian Exam Forms (SSC, UPSC, NTA)',
@@ -419,7 +419,7 @@ export const INDIA_LANDING_PAGES: IndiaLandingSpec[] = [
     ],
     whyUseParagraphs: [
       'Exam portals for UPSC, SSC, NTA (JEE/NEET), GATE, and IBPS often reject PDFs that have irregular mobile-camera page dimensions or exceed strict KB ceilings. Normalizing page sizes to A4 first ensures verification officers see clean, printable documents without clipped edges.',
-      'PDF Toolkit lets Indian students resize, crop dark scan borders, merge multiple marksheets, and compress below 100 KB or 200 KB completely offline from phone or laptop.',
+      'PDF Pilot lets Indian students resize, crop dark scan borders, merge multiple marksheets, and compress below 100 KB or 200 KB completely offline from phone or laptop.',
     ],
     faqs: [
       {

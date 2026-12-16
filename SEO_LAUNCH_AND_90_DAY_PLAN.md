@@ -1,19 +1,19 @@
-# PDF Toolkit — Launch Checklist, Custom Domain Setup & 90-Day SEO Plan
+# PDF Pilot — Launch Checklist, Custom Domain Setup & 90-Day SEO Plan
 
 ---
 
 ## 1. Custom Domain Setup on GitHub Pages (`CNAME`)
 
-Hosting on a custom domain (e.g., `pdftoolkit.in` or `tools.yourdomain.com`) builds brand trust, earns higher CTR in Indian SERPs, and keeps your URLs portable if you ever switch static hosts.
+Hosting on a custom domain (e.g., `pdfpilot.in` or `tools.yourdomain.com`) builds brand trust, earns higher CTR in Indian SERPs, and keeps your URLs portable if you ever switch static hosts.
 
 1. **Create `public/CNAME`**:
-   - Put your exact domain on a single line (e.g., `pdftoolkit.in` or `www.pdftoolkit.in`). Vite copies everything in `public/` into `dist/`.
+   - Put your exact domain on a single line (e.g., `pdfpilot.in` or `www.pdfpilot.in`). Vite copies everything in `public/` into `dist/`.
 2. **Update Build Base & Site URL**:
    - In [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), set:
      - `VITE_BASE_PATH: /` (root path instead of `/<repo-name>/`)
-     - `VITE_SITE_URL: https://pdftoolkit.in/`
+     - `VITE_SITE_URL: https://pdfpilot.in/`
 3. **Configure DNS Records at Your Registrar**:
-   - For an apex domain (`pdftoolkit.in`), add the 4 GitHub Pages `A` records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and `AAAA` records (`2606:50c0:8000::153` through `8003::153`).
+   - For an apex domain (`pdfpilot.in`), add the 4 GitHub Pages `A` records (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and `AAAA` records (`2606:50c0:8000::153` through `8003::153`).
    - For a `www` subdomain, add a `CNAME` pointing `www` → `<username>.github.io`.
 4. **Enable HTTPS in GitHub Settings → Pages**:
    - Enter your custom domain, wait for DNS check, and enable **Enforce HTTPS**.

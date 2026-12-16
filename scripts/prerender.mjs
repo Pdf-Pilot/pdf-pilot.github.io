@@ -21,7 +21,7 @@ const rawBase = process.env.VITE_BASE_PATH || '/';
 const basePath = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 const routerBasename = basePath === '/' ? '/' : basePath.replace(/\/+$/, '');
 const siteUrlRaw =
-  process.env.VITE_SITE_URL || `https://pdftoolkit.github.io${basePath}`;
+  process.env.VITE_SITE_URL || `https://pdfpilot.github.io${basePath}`;
 const siteUrl = siteUrlRaw.endsWith('/') ? siteUrlRaw : `${siteUrlRaw}/`;
 
 const ssrMod = await import(pathToFileURL(ssrEntryPath).href);
@@ -44,7 +44,7 @@ function escapeAttr(str) {
 
 function buildHtmlDocument(routePath, bodyHtml, seo) {
   const isHindi = routePath === '/hi/' || routePath.startsWith('/hi/');
-  const title = seo?.title || 'PDF Toolkit — 100% Client-Side Private PDF Tools';
+  const title = seo?.title || 'PDF Pilot — 100% Client-Side Private PDF Tools';
   const desc =
     seo?.description ||
     'Free, open-source PDF tools running 100% locally in your browser. Zero uploads.';
@@ -72,7 +72,7 @@ function buildHtmlDocument(routePath, bodyHtml, seo) {
   const headInjections = [
     `    <meta name="robots" content="${robotsContent}" />`,
     `    <link rel="canonical" href="${escapeAttr(canonical)}" />`,
-    `    <meta property="og:site_name" content="PDF Toolkit" />`,
+    `    <meta property="og:site_name" content="PDF Pilot" />`,
     `    <meta property="og:url" content="${escapeAttr(canonical)}" />`,
     `    <meta property="og:image" content="${escapeAttr(ogImage)}" />`,
     `    <meta name="twitter:card" content="summary_large_image" />`,
@@ -115,7 +115,7 @@ generateOgPng(path.join(distDir, 'og', 'home.png'), {
   badge: 'OFFLINE PWA - ZERO UPLOAD',
 });
 generateOgPng(path.join(distDir, 'og', 'default.png'), {
-  title: 'PDF TOOLKIT',
+  title: 'PDF PILOT',
   badge: '100% CLIENT-SIDE PRIVACY',
 });
 
@@ -184,7 +184,7 @@ const notFoundHtml = `<!doctype html>
   <head>
     <meta charset="UTF-8" />
     <meta name="robots" content="noindex,follow" />
-    <title>Redirecting... | PDF Toolkit</title>
+    <title>Redirecting... | PDF Pilot</title>
     <script>
       (function () {
         var base = ${JSON.stringify(basePath)};
@@ -197,7 +197,7 @@ const notFoundHtml = `<!doctype html>
     </script>
   </head>
   <body>
-    <p>Redirecting to <a href="${escapeAttr(basePath)}">PDF Toolkit</a>...</p>
+    <p>Redirecting to <a href="${escapeAttr(basePath)}">PDF Pilot</a>...</p>
   </body>
 </html>`;
 fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf8');

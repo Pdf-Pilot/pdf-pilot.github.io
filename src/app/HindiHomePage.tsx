@@ -8,7 +8,7 @@ export function HindiHomePage() {
   return (
     <div lang="hi" className="space-y-8">
       <SeoHead
-        title="PDF टूलकिट (हिन्दी) — 100% मुफ़्त और ऑफ़लाइन PDF टूल्स"
+        title="PDF पायलट (हिन्दी) — 100% मुफ़्त और ऑफ़लाइन PDF टूल्स"
         description="बिना फ़ाइल अपलोड किए PDF मर्ज, कम्प्रेस (100KB/200KB), स्प्लिट, अनलॉक और OCR करें। 100% निजी, सीधे आपके ब्राउज़र में चलता है।"
         routePath="/hi/"
         ogImagePath="og/home.png"
@@ -20,7 +20,7 @@ export function HindiHomePage() {
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'WebApplication',
-          name: 'PDF टूलकिट (हिन्दी)',
+          name: 'PDF पायलट (हिन्दी)',
           inLanguage: 'hi',
           url: buildCanonicalUrl('/hi/'),
           applicationCategory: 'UtilitiesApplication',

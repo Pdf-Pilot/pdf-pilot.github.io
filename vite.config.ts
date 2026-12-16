@@ -15,10 +15,10 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', '.nojekyll'],
       manifest: {
-        name: 'PDF Toolkit — Client-Side PDF Tools',
-        short_name: 'PDF Toolkit',
+        name: 'PDF Pilot — Client-Side PDF Tools',
+        short_name: 'PDF Pilot',
         description:
-          '100% client-side, private, offline PDF toolkit. Your files never leave your device.',
+          '100% client-side, private, offline PDF Pilot suite. Your files never leave your device.',
         theme_color: '#2563eb',
         background_color: '#0f172a',
         display: 'standalone',
@@ -42,7 +42,7 @@ export default defineConfig({
             urlPattern: /\/engines\/(ghostscript|tesseract|pdfjs)\//i,
             handler: 'CacheFirst',
             options: {
-              cacheName: 'pdf-toolkit-wasm-engines-v1',
+              cacheName: 'pdf-pilot-wasm-engines-v1',
               expiration: {
                 maxEntries: 30,
                 maxAgeSeconds: 60 * 60 * 24 * 90,

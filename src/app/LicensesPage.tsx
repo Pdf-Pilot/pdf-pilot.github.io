@@ -83,8 +83,8 @@ export function LicensesPage() {
   return (
     <div className="mx-auto max-w-4xl space-y-6">
       <SeoHead
-        title="Open Source Licenses & Attribution | PDF Toolkit"
-        description="Complete open source license notices, AGPL-3.0 compliance details, and source links for PDF Toolkit. 100% private, runs in your browser."
+        title="Open Source Licenses & Attribution | PDF Pilot"
+        description="Complete open source license notices, AGPL-3.0 compliance details, and source links for PDF Pilot. 100% private, runs in your browser."
         routePath="/licenses/"
         ogImagePath="og/default.png"
       />
@@ -104,7 +104,7 @@ export function LicensesPage() {
         <div>
           <h1 className="text-2xl font-bold">Open Source Licenses & Source</h1>
           <p className="text-sm text-slate-600 dark:text-slate-400">
-            PDF Toolkit runs 100% locally in your browser using free, open-source software.
+            PDF Pilot runs 100% locally in your browser using free, open-source software.
             MuPDF is not used; Ghostscript (AGPL-3.0-or-later) is used lazily for optimization and PDF/A tools.
           </p>
         </div>

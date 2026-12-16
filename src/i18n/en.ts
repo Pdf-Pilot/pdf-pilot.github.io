@@ -1,5 +1,5 @@
 export const en = {
-  appName: 'PDF Toolkit',
+  appName: 'PDF Pilot',
   tagline: '100% Client-Side, Private & Offline PDF Tools',
   privacyBanner:
     'Your files never leave your device. Everything runs locally in your browser via WebAssembly and Web Workers — zero uploads, zero servers, zero tracking.',

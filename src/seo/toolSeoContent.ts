@@ -137,20 +137,20 @@ const CATEGORY_CONTEXT: Record<
 
 const CURATED_OVERRIDES: Partial<Record<string, Partial<ToolSeoContent>>> = {
   merge: {
-    seoTitle: 'Merge PDF Files Online Free – No Upload | PDF Toolkit',
+    seoTitle: 'Merge PDF Files Online Free – No Upload | PDF Pilot',
     metaDescription:
       'Combine multiple PDF files into one ordered document with zero file size limits. 100% private, runs in your browser offline on phone or PC.',
     h1: 'Merge PDF Files Online Free – No Upload',
     primaryKeyword: 'merge pdf',
     whyUseParagraphs: [
-      'Combining invoices, scanned certificates, job applications, or study notes usually forces you to upload confidential documents to third-party servers. PDF Toolkit merges PDF files completely inside your browser memory so bank statements, Aadhaar copies, and contracts never cross the network.',
+      'Combining invoices, scanned certificates, job applications, or study notes usually forces you to upload confidential documents to third-party servers. PDF Pilot merges PDF files completely inside your browser memory so bank statements, Aadhaar copies, and contracts never cross the network.',
       'Unlike cloud combiners that impose daily file limits or watermark outputs, our Web Worker pipeline processes unlimited merges locally and preserves vector text, hyperlinks, and crisp page dimensions across every combined file.',
     ],
     faqs: [
       {
         question: 'Can I merge PDFs without uploading them to a server?',
         answer:
-          'Yes. PDF Toolkit uses @cantoo/pdf-lib inside a local Web Worker. Your selected PDFs are read directly from your device memory and combined into a single download without any network upload.',
+          'Yes. PDF Pilot uses @cantoo/pdf-lib inside a local Web Worker. Your selected PDFs are read directly from your device memory and combined into a single download without any network upload.',
       },
       {
         question: 'Is there a limit on how many PDF files I can combine?',
@@ -170,18 +170,18 @@ const CURATED_OVERRIDES: Partial<Record<string, Partial<ToolSeoContent>>> = {
       {
         question: 'Does Merge PDF work offline on mobile and desktop?',
         answer:
-          'Yes. Once PDF Toolkit loads once, the Progressive Web App caches the tool so you can combine PDFs offline on Android, Windows, macOS, and Linux.',
+          'Yes. Once PDF Pilot loads once, the Progressive Web App caches the tool so you can combine PDFs offline on Android, Windows, macOS, and Linux.',
       },
     ],
   },
   'compress-pdf': {
-    seoTitle: 'Compress PDF Online Free – No Upload | PDF Toolkit',
+    seoTitle: 'Compress PDF Files Online Free – No Upload | PDF Pilot',
     metaDescription:
       'Reduce PDF file size locally using Ghostscript presets or target KB portal limits. 100% private, runs in your browser offline without signup.',
     h1: 'Compress PDF Online Free – Reduce File Size Locally',
     primaryKeyword: 'compress pdf',
     whyUseParagraphs: [
-      'Government portals, university admission forms, and email attachments frequently reject PDFs over 100 KB, 200 KB, or 1 MB. PDF Toolkit runs full Ghostscript 10 compiled to WebAssembly directly in your browser to downsample bloated images, deduplicate streams, and subset fonts without uploading sensitive files.',
+      'Government portals, university admission forms, and email attachments frequently reject PDFs over 100 KB, 200 KB, or 1 MB. PDF Pilot runs full Ghostscript 10 compiled to WebAssembly directly in your browser to downsample bloated images, deduplicate streams, and subset fonts without uploading sensitive files.',
       'Choose Screen (72 DPI), eBook (150 DPI), Printer (300 DPI), Custom DPI, or automated Target Size mode (such as 100 KB or 200 KB) and inspect exact before-and-after byte savings immediately.',
     ],
     faqs: [
@@ -208,28 +208,28 @@ const CURATED_OVERRIDES: Partial<Record<string, Partial<ToolSeoContent>>> = {
     ],
   },
   split: {
-    seoTitle: 'Split PDF Online Free – No Upload | PDF Toolkit',
+    seoTitle: 'Split PDF Files Online Free – No Upload | PDF Pilot',
     metaDescription:
       'Split any PDF by page ranges, every N pages, bookmarks, or target file size. 100% private, runs in your browser with instant ZIP download.',
     h1: 'Split PDF Online Free by Ranges, Chapters, or Size',
     primaryKeyword: 'split pdf',
   },
   'protect-pdf': {
-    seoTitle: 'Protect PDF Password Online Free | PDF Toolkit',
+    seoTitle: 'Protect PDF Password Online Free – Safe | PDF Pilot',
     metaDescription:
       'Encrypt sensitive PDF files with real AES-256 passwords via QPDF WebAssembly. 100% private, runs in your browser with zero server uploads.',
     h1: 'Password Protect PDF (AES-256) Online Free',
     primaryKeyword: 'protect pdf with password',
   },
   'unlock-pdf': {
-    seoTitle: 'Unlock PDF Online Free – No Upload | PDF Toolkit',
+    seoTitle: 'Unlock PDF Files Online Free – No Upload | PDF Pilot',
     metaDescription:
       'Unlock password-protected PDFs and remove print or copy limits safely on device. 100% private, runs in your browser via QPDF WebAssembly.',
     h1: 'Unlock PDF Online Free – Remove PDF Password',
     primaryKeyword: 'unlock pdf',
   },
   'ocr-pdf': {
-    seoTitle: 'OCR PDF Online Free – English & Hindi | PDF Toolkit',
+    seoTitle: 'OCR PDF Online Free – English and Hindi | PDF Pilot',
     metaDescription:
       'Turn scanned PDFs into searchable text PDFs in English, Hindi, and more languages. 100% private, runs in your browser using Tesseract OCR.',
     h1: 'OCR PDF to Searchable Text Online Free (English & Hindi)',
@@ -252,24 +252,25 @@ function fitTitle(rawName: string): string {
 
   const hasPdf = /\bpdf\b/i.test(safeName);
   const candidates = [
-    `${safeName} Online Free – No Upload | PDF Toolkit`,
-    `${shortName} Online Free – No Upload | PDF Toolkit`,
+    `${safeName} Online Free – No Upload | PDF Pilot`,
+    `${shortName} Online Free – No Upload | PDF Pilot`,
     hasPdf
-      ? `${safeName} Tool Online Free – No Upload | PDF Toolkit`
-      : `${safeName} PDF Online Free – No Upload | PDF Toolkit`,
-    `${safeName} Files Online Free – No Upload | PDF Toolkit`,
-    `${safeName} Online Free | PDF Toolkit`,
-    `${shortName} Online Free | PDF Toolkit`,
+      ? `${safeName} Tool Online Free – No Upload | PDF Pilot`
+      : `${safeName} PDF Online Free – No Upload | PDF Pilot`,
+    `${safeName} Files Online Free – No Upload | PDF Pilot`,
+    `${shortName} Tool Online Free – No Upload | PDF Pilot`,
+    `${safeName} Online Free | PDF Pilot`,
+    `${shortName} Online Free | PDF Pilot`,
     hasPdf
-      ? `${shortName} Tool Online Free | PDF Toolkit`
-      : `${shortName} PDF Online Free | PDF Toolkit`,
-    `${safeName} Free – No Upload | PDF Toolkit`,
-    `${shortName} Free – No Upload | PDF Toolkit`,
-    `${safeName} Free Tool | PDF Toolkit`,
-    `${shortName} Free Tool | PDF Toolkit`,
-    `${shortName} PDF Free Tool | PDF Toolkit`,
-    `${shortName} Online Free Tool | PDF Toolkit`,
-    `${shortName.slice(0, 26).trim()} Free Online Tool | PDF Toolkit`,
+      ? `${shortName} Tool Online Free | PDF Pilot`
+      : `${shortName} PDF Online Free | PDF Pilot`,
+    `${safeName} Free – No Upload | PDF Pilot`,
+    `${shortName} Free – No Upload | PDF Pilot`,
+    `${safeName} Free Tool | PDF Pilot`,
+    `${shortName} Free Tool | PDF Pilot`,
+    `${shortName} PDF Free Tool | PDF Pilot`,
+    `${shortName} Online Free Tool | PDF Pilot`,
+    `${shortName.slice(0, 28).trim()} Free Online Tool | PDF Pilot`,
   ];
 
   for (const c of candidates) {
@@ -278,7 +279,7 @@ function fitTitle(rawName: string): string {
   }
   const best = candidates.find((c) => escLen(c) <= 60) ?? candidates[candidates.length - 1];
   if (escLen(best) > 60) {
-    return `${shortName.slice(0, 32).replace(/\s+\S*$/, '')} Online Free | PDF Toolkit`;
+    return `${shortName.slice(0, 32).replace(/\s+\S*$/, '')} Online Free | PDF Pilot`;
   }
   return best;
 }
@@ -372,7 +373,7 @@ export function getToolSeoContent(tool: ToolDefinition): ToolSeoContent {
       question: `Can I use ${tool.name} offline or on Android?`,
       answer: tool.unavailableOffline
         ? 'This conversion cannot run reliably offline in a browser because native Office layout engines are required.'
-        : 'Yes. PDF Toolkit installs as a PWA and works offline across desktop and mobile browsers.',
+        : 'Yes. PDF Pilot installs as a PWA and works offline across desktop and mobile browsers.',
     },
   ];
 

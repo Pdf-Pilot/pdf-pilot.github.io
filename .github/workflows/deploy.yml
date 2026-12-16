@@ -1,4 +1,4 @@
-name: Deploy PDF Toolkit to GitHub Pages
+name: Deploy PDF Pilot to GitHub Pages
 
 on:
   push:

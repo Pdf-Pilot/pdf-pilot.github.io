@@ -67,7 +67,7 @@ fs.writeFileSync(path.join(distDir, '404.html'), baseHtml, 'utf8');
 
 // 2. Pre-render tool pages at dist/tool/<id>/index.html
 for (const tool of tools) {
-  const pageTitle = `${tool.name} — PDF Toolkit`;
+  const pageTitle = `${tool.name} — PDF Pilot`;
   const pageDesc = `${tool.description} 100% client-side, private, and offline in your browser.`;
   const canonical = `${siteUrl}tool/${tool.id}/`;
   const jsonLd = JSON.stringify({

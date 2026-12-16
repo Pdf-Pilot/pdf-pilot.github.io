@@ -1,8 +1,8 @@
 {
-  "name": "pdf-toolkit",
+  "name": "pdf-pilot",
   "private": true,
   "version": "1.0.0",
-  "description": "100% client-side, private, open-source PDF toolkit hosted on GitHub Pages.",
+  "description": "100% client-side, private, open-source PDF Pilot suite hosted on GitHub Pages.",
   "type": "module",
   "scripts": {
     "sync-engines": "node scripts/sync-engines.mjs",

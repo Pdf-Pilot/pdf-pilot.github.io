@@ -35,7 +35,7 @@ export function getSiteBaseUrl(): string {
   if (typeof window !== 'undefined') {
     return `${window.location.origin}${normBase}`;
   }
-  return `https://pdftoolkit.github.io${normBase}`;
+  return `https://pdfpilot.github.io${normBase}`;
 }
 
 export function buildCanonicalUrl(routePath: string): string {

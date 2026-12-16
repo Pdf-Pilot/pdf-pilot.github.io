@@ -29,7 +29,7 @@ export function HindiToolPage() {
     return (
       <div className="mx-auto max-w-xl space-y-4 rounded-2xl border border-slate-200 bg-white p-8 text-center dark:border-slate-800 dark:bg-slate-900">
         <SeoHead
-          title="टूल नहीं मिला | PDF Toolkit"
+          title="टूल नहीं मिला | PDF Pilot"
           description="अनुरोधित हिंदी PDF टूल उपलब्ध नहीं है।"
           routePath="/hi/"
           noindex
@@ -60,7 +60,7 @@ export function HindiToolPage() {
           {
             '@context': 'https://schema.org',
             '@type': 'SoftwareApplication',
-            name: `${spec.h1} — PDF Toolkit`,
+            name: `${spec.h1} — PDF Pilot`,
             description: spec.metaDescription,
             url: canonicalUrl,
             inLanguage: 'hi',
@@ -75,7 +75,7 @@ export function HindiToolPage() {
               {
                 '@type': 'ListItem',
                 position: 1,
-                name: 'PDF टूलकिट (हिन्दी)',
+                name: 'PDF पायलट (हिन्दी)',
                 item: buildCanonicalUrl('/hi/'),
               },
               {

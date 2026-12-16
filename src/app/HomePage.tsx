@@ -65,7 +65,7 @@ export function HomePage() {
   return (
     <div className="space-y-8">
       <SeoHead
-        title="PDF Toolkit — 104 Free Private PDF Tools Online (No Upload)"
+        title="PDF Pilot — 104 Free Private PDF Tools Online (No Upload)"
         description="Merge, split, compress, unlock, OCR, and edit PDFs online free without uploading files. 100% private, runs in your browser offline."
         routePath="/"
         ogImagePath="og/home.png"
@@ -77,7 +77,7 @@ export function HomePage() {
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'WebApplication',
-          name: 'PDF Toolkit',
+          name: 'PDF Pilot',
           description:
             '100% client-side, private, offline PDF toolkit running in your browser via WebAssembly.',
           applicationCategory: 'UtilitiesApplication',

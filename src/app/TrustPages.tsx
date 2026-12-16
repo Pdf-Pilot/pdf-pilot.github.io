@@ -6,23 +6,23 @@ export function AboutPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <SeoHead
-        title="About PDF Toolkit – Open-Source Local PDF Suite"
-        description="Learn who builds PDF Toolkit, why it runs 100% client-side with zero servers, and which open-source WebAssembly engines power it."
+        title="About PDF Pilot – Open-Source Local PDF Suite"
+        description="Learn who builds PDF Pilot, why it runs 100% client-side with zero servers, and which open-source WebAssembly engines power it."
         routePath="/about/"
         ogImagePath="og/default.png"
       />
       <h1 className="text-3xl font-extrabold tracking-tight">
-        About PDF Toolkit
+        About PDF Pilot
       </h1>
       <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
         <p>
-          <strong>PDF Toolkit</strong> is a free, open-source, 100% browser-based PDF suite built for people who refuse to upload sensitive financial, identity, academic, or legal documents to third-party servers.
+          <strong>PDF Pilot</strong> is a free, open-source, 100% browser-based PDF suite built for people who refuse to upload sensitive financial, identity, academic, or legal documents to third-party servers.
         </p>
         <h2 className="pt-2 text-lg font-bold text-slate-900 dark:text-white">
           Author, Maintainers &amp; Editorial Standards
         </h2>
         <p>
-          <strong>Authored by the PDF Toolkit Maintainers</strong> (open-source web &amp; document engineering contributors). Every tool implementation, Hindi translation, and portal sizing guide is reviewed against real PDFium/Adobe Reader output behavior and inspected directly in static production builds rather than generated from unverified templates.
+          <strong>Authored by the PDF Pilot Maintainers</strong> (open-source web &amp; document engineering contributors). Every tool implementation, Hindi translation, and portal sizing guide is reviewed against real PDFium/Adobe Reader output behavior and inspected directly in static production builds rather than generated from unverified templates.
         </p>
         <p>
           Maintained as an open-source static web application hosted on GitHub Pages under the AGPL-3.0-or-later license (matching upstream Ghostscript), every single tool runs locally via vetted open-source engines: <strong>@cantoo/pdf-lib</strong>, <strong>Mozilla PDF.js</strong>, <strong>QPDF 12 WebAssembly</strong>, <strong>Ghostscript 10 WebAssembly</strong>, and <strong>Tesseract.js OCR</strong>.
@@ -31,7 +31,7 @@ export function AboutPage() {
           No Fake Features Policy
         </h2>
         <p>
-          When a format cannot be converted reliably in a static browser sandbox without a desktop office suite (such as Word <code>.docx</code>, Excel <code>.xlsx</code>, or PowerPoint <code>.pptx</code>), PDF Toolkit explicitly labels it as <strong>Not available offline</strong> rather than fabricating results.
+          When a format cannot be converted reliably in a static browser sandbox without a desktop office suite (such as Word <code>.docx</code>, Excel <code>.xlsx</code>, or PowerPoint <code>.pptx</code>), PDF Pilot explicitly labels it as <strong>Not available offline</strong> rather than fabricating results.
         </p>
         <div className="flex flex-wrap gap-3 pt-2 text-xs font-semibold">
           <Link to="/how-local-processing-works/" className="text-blue-600 hover:underline">
@@ -53,7 +53,7 @@ export function HowLocalProcessingPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <SeoHead
-        title="How Local Browser Processing Works – Zero Uploads | PDF Toolkit"
+        title="How Local Browser Processing Works – Zero Uploads | PDF Pilot"
         description="Technical proof explaining how WebAssembly, MEMFS, and Web Workers process your PDFs offline inside your browser without servers."
         routePath="/how-local-processing-works/"
         ogImagePath="og/default.png"
@@ -70,7 +70,7 @@ export function HowLocalProcessingPage() {
           1. Static File Hosting Only
         </h2>
         <p>
-          PDF Toolkit is hosted purely as static HTML, CSS, JavaScript, and WebAssembly assets on GitHub Pages. There is no upload endpoint, no database, and no backend server capable of receiving your files.
+          PDF Pilot is hosted purely as static HTML, CSS, JavaScript, and WebAssembly assets on GitHub Pages. There is no upload endpoint, no database, and no backend server capable of receiving your files.
         </p>
         <h2 className="text-lg font-bold text-slate-900 dark:text-white">
           2. In-Memory Web Workers &amp; WASM Virtual Filesystem
@@ -94,8 +94,8 @@ export function PrivacyPolicyPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <SeoHead
-        title="Privacy Policy – Zero File Uploads | PDF Toolkit"
-        description="PDF Toolkit processes all PDFs locally in your browser. Zero file uploads, zero tracking cookies, and local-only preferences."
+        title="Privacy Policy – Zero File Uploads | PDF Pilot"
+        description="PDF Pilot processes all PDFs locally in your browser. Zero file uploads, zero tracking cookies, and local-only preferences."
         routePath="/privacy-policy/"
         ogImagePath="og/default.png"
       />
@@ -106,13 +106,13 @@ export function PrivacyPolicyPage() {
           Document &amp; File Privacy
         </h2>
         <p>
-          We do not collect, transmit, store, or inspect any PDF, image, password, or text you open in PDF Toolkit. All document processing executes exclusively inside your local web browser.
+          We do not collect, transmit, store, or inspect any PDF, image, password, or text you open in PDF Pilot. All document processing executes exclusively inside your local web browser.
         </p>
         <h2 className="text-lg font-bold text-slate-900 dark:text-white">
           Local Browser Storage
         </h2>
         <p>
-          PDF Toolkit stores only your UI theme, language preference, saved split/merge preset strings, and recent file <em>names and byte sizes</em> (never file contents) in your browser’s <code>localStorage</code>. You can clear this history in one click on the home page.
+          PDF Pilot stores only your UI theme, language preference, saved split/merge preset strings, and recent file <em>names and byte sizes</em> (never file contents) in your browser’s <code>localStorage</code>. You can clear this history in one click on the home page.
         </p>
         <h2 className="text-lg font-bold text-slate-900 dark:text-white">
           OCR Language Packs &amp; Static Hosting Logs
@@ -135,15 +135,15 @@ export function TermsPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <SeoHead
-        title="Terms of Use & Open Source License | PDF Toolkit"
-        description="Terms of use, AGPL-3.0-or-later open-source license notice, and warranty disclaimer for PDF Toolkit."
+        title="Terms of Use & Open Source License | PDF Pilot"
+        description="Terms of use, AGPL-3.0-or-later open-source license notice, and warranty disclaimer for PDF Pilot."
         routePath="/terms/"
         ogImagePath="og/default.png"
       />
       <h1 className="text-3xl font-extrabold tracking-tight">Terms of Use</h1>
       <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
         <p>
-          PDF Toolkit is provided free of charge as open-source software under the <strong>AGPL-3.0-or-later</strong> license on an &ldquo;AS IS&rdquo; basis without warranties of any kind.
+          PDF Pilot is provided free of charge as open-source software under the <strong>AGPL-3.0-or-later</strong> license on an &ldquo;AS IS&rdquo; basis without warranties of any kind.
         </p>
         <p>
           Always keep backups of important original files before modifying, redacting, or compressing documents, and verify output PDFs before submitting them to official portals or printing.
@@ -160,8 +160,8 @@ export function ContactPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <SeoHead
-        title="Contact & Bug Reports | PDF Toolkit"
-        description="Report bugs, suggest new offline PDF tools, or review security and licensing questions for PDF Toolkit."
+        title="Contact & Bug Reports | PDF Pilot"
+        description="Report bugs, suggest new offline PDF tools, or review security and licensing questions for PDF Pilot."
         routePath="/contact/"
         ogImagePath="og/default.png"
       />
@@ -170,7 +170,7 @@ export function ContactPage() {
       </h1>
       <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
         <p>
-          Found a rendering issue, browser compatibility quirk, or translation improvement in English or Hindi? Because PDF Toolkit has no backend server or contact form database, the fastest way to reach the maintainers is via GitHub Issues on the project repository.
+          Found a rendering issue, browser compatibility quirk, or translation improvement in English or Hindi? Because PDF Pilot has no backend server or contact form database, the fastest way to reach the maintainers is via GitHub Issues on the project repository.
         </p>
         <ul className="list-disc space-y-1.5 pl-5">
           <li>Include your browser name and version (e.g., Chrome Android 131, Firefox 133).</li>
@@ -186,7 +186,7 @@ export function ComparisonPage() {
   return (
     <article className="mx-auto max-w-4xl space-y-6">
       <SeoHead
-        title="Client-Side vs Cloud PDF Tools – Honest Comparison | PDF Toolkit"
+        title="Client-Side vs Cloud PDF Tools – Honest Comparison | PDF Pilot"
         description="Compare 100% browser-based WebAssembly PDF tools against cloud upload sites across privacy, speed, offline access, and real format limits."
         routePath="/client-side-vs-server-pdf-tools/"
         ogImagePath="og/default.png"
@@ -194,7 +194,7 @@ export function ComparisonPage() {
           '@context': 'https://schema.org',
           '@type': 'Article',
           headline: 'Client-Side Browser PDF Tools vs Cloud Upload Websites',
-          author: { '@type': 'Organization', name: 'PDF Toolkit Maintainers' },
+          author: { '@type': 'Organization', name: 'PDF Pilot Maintainers' },
         }}
       />
       <h1 className="text-3xl font-extrabold tracking-tight">
@@ -209,7 +209,7 @@ export function ComparisonPage() {
             <thead>
               <tr className="border-b border-slate-200 dark:border-slate-800">
                 <th className="py-2 pr-4 font-bold">Factor</th>
-                <th className="py-2 pr-4 font-bold text-emerald-700 dark:text-emerald-400">PDF Toolkit (Client-Side WASM)</th>
+                <th className="py-2 pr-4 font-bold text-emerald-700 dark:text-emerald-400">PDF Pilot (Client-Side WASM)</th>
                 <th className="py-2 font-bold">Typical Cloud PDF Sites</th>
               </tr>
             </thead>
