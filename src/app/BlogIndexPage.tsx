@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { BookOpen, ChevronRight } from 'lucide-react';
-import { BLOG_POSTS, TWENTY_ARTICLE_PLAN } from '../content/blogPosts';
+import { BLOG_POSTS } from '../content/blogPosts';
 import { SeoHead } from './SeoHead';
 import { buildCanonicalUrl } from '../utils/assets';
 
@@ -57,46 +57,6 @@ export function BlogIndexPage() {
           </Link>
         ))}
       </div>
-
-      <section className="space-y-3 rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-bold">
-          20-Article Editorial Roadmap (Prioritized by User Demand)
-        </h2>
-        <div className="overflow-auto">
-          <table className="w-full text-left text-xs">
-            <thead className="border-b border-slate-200 dark:border-slate-800">
-              <tr>
-                <th className="py-2 pr-3">#</th>
-                <th className="py-2 pr-3">Article Title</th>
-                <th className="py-2 pr-3">Target Keyword</th>
-                <th className="py-2">Status</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
-              {TWENTY_ARTICLE_PLAN.map((row) => (
-                <tr key={row.priority}>
-                  <td className="py-2 pr-3 font-semibold">{row.priority}</td>
-                  <td className="py-2 pr-3">{row.title}</td>
-                  <td className="py-2 pr-3 font-mono text-slate-500">
-                    {row.keyword}
-                  </td>
-                  <td className="py-2">
-                    <span
-                      className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${
-                        row.status === 'Published'
-                          ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300'
-                          : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-400'
-                      }`}
-                    >
-                      {row.status}
-                    </span>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
     </div>
   );
 }

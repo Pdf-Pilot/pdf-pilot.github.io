@@ -4,7 +4,7 @@ export const hi = {
   privacyBanner:
     'आपकी फ़ाइलें कभी भी आपके डिवाइस से बाहर नहीं जातीं। सब कुछ सीधे आपके ब्राउज़र में WebAssembly और Web Workers से चलता है — कोई अपलोड नहीं, कोई सर्वर नहीं।',
   privacyShort: 'आपकी फ़ाइलें कभी आपके डिवाइस से बाहर नहीं जातीं',
-  searchPlaceholder: '85+ PDF टूल्स खोजें (मर्ज, कंप्रेस, OCR, पासवर्ड...)',
+  searchPlaceholder: '100+ PDF टूल्स खोजें (मर्ज, कंप्रेस, OCR, पासवर्ड...)',
   allTools: 'सभी टूल्स',
   popularTools: 'लोकप्रिय टूल्स',
   recentTools: 'हाल ही में उपयोग किए गए',

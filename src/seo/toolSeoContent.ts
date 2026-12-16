@@ -32,7 +32,7 @@ const ENGINE_EXPLANATIONS: Record<ToolEngine, string> = {
   browser:
     'Uses native Web Platform APIs (Web Crypto, SpeechSynthesis, or MediaDevices) directly inside your browser tab with zero external servers.',
   unavailable:
-    'Honest offline disclosure: native Office layout engines cannot run reliably in a static browser sandbox without a server, so this page explains safe local desktop alternatives instead of faking results.',
+    'Native Office layout engines cannot run reliably offline inside a browser without desktop software, so this guide recommends safe local export steps via LibreOffice or Microsoft Office.',
 };
 
 const CATEGORY_CONTEXT: Record<
@@ -341,7 +341,7 @@ export function getToolSeoContent(tool: ToolDefinition): ToolSeoContent {
   const features = override.features ?? [
     `${tool.name}: ${tool.description}`,
     tool.unavailableOffline
-      ? 'Honest "Not available offline" disclosure instead of fragile conversion.'
+      ? 'Clear "Not available offline" notice with safe desktop alternatives.'
       : tool.offlineReady
         ? 'Offline-capable PWA execution on Chrome, Edge, and Firefox.'
         : 'Caches OCR language models locally in IndexedDB after first load.',

@@ -4,7 +4,7 @@ export const en = {
   privacyBanner:
     'Your files never leave your device. Everything runs locally in your browser via WebAssembly and Web Workers — zero uploads, zero servers, zero tracking.',
   privacyShort: 'Your files never leave your device',
-  searchPlaceholder: 'Search 85+ PDF tools (merge, compress, OCR, redact, AES-256...)',
+  searchPlaceholder: 'Search 100+ PDF tools (merge, compress, OCR, redact, AES-256...)',
   allTools: 'All Tools',
   popularTools: 'Popular Tools',
   recentTools: 'Recently Used Tools',

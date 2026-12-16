@@ -19,19 +19,28 @@ export function AboutPage() {
           <strong>PDF Pilot</strong> is a free, open-source, 100% browser-based PDF suite built for people who refuse to upload sensitive financial, identity, academic, or legal documents to third-party servers.
         </p>
         <h2 className="pt-2 text-lg font-bold text-slate-900 dark:text-white">
-          Author, Maintainers &amp; Editorial Standards
+          Creator &amp; Quality Standards
         </h2>
         <p>
-          <strong>Authored by the PDF Pilot Maintainers</strong> (open-source web &amp; document engineering contributors). Every tool implementation, Hindi translation, and portal sizing guide is reviewed against real PDFium/Adobe Reader output behavior and inspected directly in static production builds rather than generated from unverified templates.
+          Created and maintained by{' '}
+          <a
+            href="https://khushwinder-dev.github.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-blue-600 hover:underline dark:text-blue-400"
+          >
+            Khushwinder (khushwinder-dev.github.io)
+          </a>
+          . Every tool and guide in PDF Pilot is tested across desktop and mobile browsers so common document workflows run fast, accurately, and privately right on your device.
         </p>
         <p>
-          Maintained as an open-source static web application hosted on GitHub Pages under the AGPL-3.0-or-later license (matching upstream Ghostscript), every single tool runs locally via vetted open-source engines: <strong>@cantoo/pdf-lib</strong>, <strong>Mozilla PDF.js</strong>, <strong>QPDF 12 WebAssembly</strong>, <strong>Ghostscript 10 WebAssembly</strong>, and <strong>Tesseract.js OCR</strong>.
+          Released as free open-source software under the AGPL-3.0-or-later license (matching upstream Ghostscript), every tool runs locally using vetted open-source engines: <strong>@cantoo/pdf-lib</strong>, <strong>Mozilla PDF.js</strong>, <strong>QPDF 12 WebAssembly</strong>, <strong>Ghostscript 10 WebAssembly</strong>, and <strong>Tesseract.js OCR</strong>.
         </p>
         <h2 className="pt-2 text-lg font-bold text-slate-900 dark:text-white">
-          No Fake Features Policy
+          Accurate Formats &amp; Browser Boundaries
         </h2>
         <p>
-          When a format cannot be converted reliably in a static browser sandbox without a desktop office suite (such as Word <code>.docx</code>, Excel <code>.xlsx</code>, or PowerPoint <code>.pptx</code>), PDF Pilot explicitly labels it as <strong>Not available offline</strong> rather than fabricating results.
+          When a document format requires desktop office software to preserve complex layouts—such as Microsoft Word <code>.docx</code>, Excel <code>.xlsx</code>, or PowerPoint <code>.pptx</code>—PDF Pilot marks it as <strong>Not available offline</strong> and shares safe local desktop export steps instead of producing broken files.
         </p>
         <div className="flex flex-wrap gap-3 pt-2 text-xs font-semibold">
           <Link to="/how-local-processing-works/" className="text-blue-600 hover:underline">
@@ -160,8 +169,8 @@ export function ContactPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-6">
       <SeoHead
-        title="Contact & Bug Reports | PDF Pilot"
-        description="Report bugs, suggest new offline PDF tools, or review security and licensing questions for PDF Pilot."
+        title="Contact – Support & Feedback | PDF Pilot"
+        description="Get in touch with the creator of PDF Pilot for feedback, feature requests, or bug reports at khushwinder-dev.github.io."
         routePath="/contact/"
         ogImagePath="og/default.png"
       />
@@ -170,12 +179,21 @@ export function ContactPage() {
       </h1>
       <div className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
         <p>
-          Found a rendering issue, browser compatibility quirk, or translation improvement in English or Hindi? Because PDF Pilot has no backend server or contact form database, the fastest way to reach the maintainers is via GitHub Issues on the project repository.
+          Have feedback, a bug report, or a feature suggestion for PDF Pilot? Reach out directly on the creator&apos;s website in a new tab:
         </p>
-        <ul className="list-disc space-y-1.5 pl-5">
-          <li>Include your browser name and version (e.g., Chrome Android 131, Firefox 133).</li>
-          <li>Describe which tool you used and any error message shown.</li>
-          <li>Never attach confidential personal PDFs to public bug reports—use synthetic sample PDFs instead.</li>
+        <div className="pt-1">
+          <a
+            href="https://khushwinder-dev.github.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:bg-blue-700"
+          >
+            Contact Developer (khushwinder-dev.github.io) →
+          </a>
+        </div>
+        <ul className="list-disc space-y-1.5 pl-5 text-xs text-slate-500 dark:text-slate-400">
+          <li>When reporting a bug, mention your browser (e.g., Chrome Android, Edge, Firefox) and which PDF tool you used.</li>
+          <li>Never send confidential personal documents when reporting an issue.</li>
         </ul>
       </div>
     </article>

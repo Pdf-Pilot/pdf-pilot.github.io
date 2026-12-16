@@ -91,6 +91,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
             >
               हिन्दी टूल्स
             </Link>
+            <a
+              href="https://khushwinder-dev.github.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden rounded-xl px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 sm:inline-flex dark:text-slate-300 dark:hover:bg-slate-800"
+            >
+              Contact
+            </a>
             {installPrompt && (
               <button
                 type="button"
@@ -163,9 +171,14 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link to="/terms/" className="hover:underline">
               Terms
             </Link>
-            <Link to="/contact/" className="hover:underline">
+            <a
+              href="https://khushwinder-dev.github.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:underline"
+            >
               Contact
-            </Link>
+            </a>
             <Link
               to="/licenses/"
               className="inline-flex items-center gap-1.5 font-medium text-blue-600 hover:underline dark:text-blue-400"
